@@ -3,7 +3,7 @@ Hi there, I'm Srikanth Sadagopan 👋✨
 </h1>
 
 <h3 align="center">
-🛡️ Cybersecurity Aspirant &nbsp;|&nbsp; 🤖 AI Enthusiast &nbsp;|&nbsp; 🧑‍💻SOC   &nbsp;|&nbsp; 🧑‍💻Blue Team
+🛡️ Cybersecurity &nbsp;|&nbsp; UI/ UX Desginer &nbsp;|&nbsp; 🤖 Product Design &nbsp;|&nbsp; 🧑‍💻SOC   &nbsp;|&nbsp; 🧑‍💻Blue Team
 </h3>
 
 <p align="center">
@@ -15,7 +15,8 @@ Hi there, I'm Srikanth Sadagopan 👋✨
 - 🎓 **Bachelor's** in Information Science & Engineering
 - 💼 Former **iOS Developer Trainee** @ ANZ
 - 💻 Former **Software Development Intern** @ Trukker
-- 🌱 Currently diving into **AI, Cybersecurity,Blue Team,Monitoring, Product Design & AI-powered Automation**
+- 💻 Former **UI/ UX Intern** @ Extion Infotech
+- 🌱 Currently diving into **AI, Cybersecurity, Product Design, UI/UX, Blue Team,Monitoring, AI-powered Automation**
 - 💡 I love learning across multiple domains instead of boxing myself into one specialization
 - 🚀 **Former Promotion Leader of Startup Club CMRIT** 
 
