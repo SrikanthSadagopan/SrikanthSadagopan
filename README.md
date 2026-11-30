@@ -3,7 +3,7 @@ Hi there, I'm Srikanth Sadagopan 👋✨
 </h1>
 
 <h3 align="center">
-🛡️ Cybersecurity &nbsp;|&nbsp; UI/ UX Desginer &nbsp;|&nbsp; 🤖 Product Design &nbsp;|&nbsp; 🧑‍💻SOC   &nbsp;|&nbsp; 🧑‍💻Blue Team
+🛡️ Cybersecurity &nbsp;|&nbsp; 🎨UI/ UX Desginer &nbsp;|&nbsp; 🤖 Product Design &nbsp;|&nbsp; 🧑‍💻SOC   &nbsp;|&nbsp; 🧑‍💻Blue Team
 </h3>
 
 <p align="center">
